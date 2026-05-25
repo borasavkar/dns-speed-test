@@ -1,0 +1,12 @@
+[
+  {"name": "Cloudflare", "ip_v4": "1.1.1.1", "ip_v6": "2606:4700:4700::1111", "type": "Speed & Privacy"},
+  {"name": "Google", "ip_v4": "8.8.8.8", "ip_v6": "2001:4860:4860::8888", "type": "Speed & Stability"},
+  {"name": "Quad9 (Unfiltered)", "ip_v4": "9.9.9.10", "ip_v6": "2620:fe::10", "type": "Speed"},
+  {"name": "Quad9 (Secure)", "ip_v4": "9.9.9.9", "ip_v6": "2620:fe::fe", "type": "Malware Blocking"},
+  {"name": "AdGuard", "ip_v4": "94.140.14.14", "ip_v6": "2a10:50c0::ad1", "type": "Ad & Tracker Blocking"},
+  {"name": "Control D", "ip_v4": "76.76.2.2", "ip_v6": "2606:1a40::2", "type": "Ad-Block & Security"},
+  {"name": "NextDNS", "ip_v4": "45.90.28.0", "ip_v6": "2a07:a8c0::", "type": "Custom Filtering"},
+  {"name": "OpenDNS", "ip_v4": "208.67.222.222", "ip_v6": "2620:119:35::35", "type": "Security & Phishing"},
+  {"name": "Mullvad", "ip_v4": "194.242.2.2", "ip_v6": "2a07:e340::2", "type": "Zero-Logging Privacy"},
+  {"name": "CleanBrowsing", "ip_v4": "185.228.168.9", "ip_v6": "2a0d:2a00:1::2", "type": "Security Filter"}
+]

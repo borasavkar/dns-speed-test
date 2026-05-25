@@ -1,0 +1,13 @@
+{
+  "extends": "./.svelte-kit/tsconfig.json",
+  "compilerOptions": {
+    // ... burada halihazırda var olan ayarların duracak ...
+  },
+  "exclude": [
+    "node_modules",
+    "src-tauri",
+    ".svelte-kit",
+    "dist",
+    "build"
+  ]
+}
